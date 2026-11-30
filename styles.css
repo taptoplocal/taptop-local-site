@@ -37,8 +37,11 @@
   * { transition: none !important; }
 }
 
+html { background: var(--navy); }
+
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: var(--font-body);
   font-size: 17px;
   line-height: 1.6;
@@ -228,7 +231,7 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .funnel-row { display: flex; flex-wrap: nowrap; gap: 8px 4px; align-items: center; }
 .funnel-stage {
   font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem; color: var(--navy);
-  background: var(--mist); border-radius: 10px; padding: 10px 16px; white-space: nowrap;
+  background: var(--mist); border-radius: 10px; padding: 10px 16px; white-space: nowrap; min-width: 0;
 }
 .funnel-final { background: var(--gold); }
 .funnel-arrow { color: var(--teal); font-weight: 800; padding: 0 8px; }
@@ -384,11 +387,18 @@ section[id], footer[id] { scroll-margin-top: 84px; }
   body { padding-bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
 }
 
+@media (max-width: 640px) {
+  .funnel { padding: 20px 10px; }
+  .funnel-row { gap: 2px; }
+  .funnel-stage { font-size: 0.7rem; padding: 7px 5px; border-radius: 8px; }
+  .funnel-arrow { padding: 0 2px; font-size: 0.8rem; }
+}
+
 @media (max-width: 400px) {
   .brand-name { font-size: 1.125rem; }
   .funnel { padding: 18px 8px; }
-  .funnel-row { gap: 2px; }
-  .funnel-stage { font-size: 0.64rem; padding: 6px 4px; border-radius: 8px; }
+  .funnel-row { gap: 1px; }
+  .funnel-stage { font-size: 0.62rem; padding: 6px 3px; border-radius: 8px; }
   .funnel-arrow { padding: 0; font-size: 0.65rem; }
   .hero-actions .btn { width: 100%; max-width: 440px; }
   .cta-row .btn { width: 100%; max-width: 440px; }

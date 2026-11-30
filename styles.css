@@ -234,6 +234,25 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .funnel-arrow { color: var(--teal); font-weight: 800; padding: 0 8px; }
 .funnel-rule { margin-top: 18px; font-size: 15.5px; color: var(--muted); max-width: 760px; }
 
+/* Works alongside (integrations): featured-in style logo strip */
+.logo-strip {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.logo-track { display: flex; width: max-content; animation: logo-scroll 30s linear infinite; }
+.logo-strip:hover .logo-track { animation-play-state: paused; }
+.logo-group { display: flex; align-items: center; gap: 56px; padding-right: 56px; }
+.logo-item { display: flex; align-items: center; gap: 12px; }
+.logo-item img { width: 44px; height: 44px; border-radius: 10px; }
+.logo-item span {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.0625rem;
+  color: var(--navy); white-space: nowrap;
+}
+@keyframes logo-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .logo-track { animation: none; } }
+.tool-note { margin-top: 22px; color: var(--muted); font-size: 0.9375rem; }
+
 /* What they get list */
 .get-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; counter-reset: getstep; }
 .get-list li {

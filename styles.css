@@ -162,13 +162,8 @@ section[id], footer[id] { scroll-margin-top: 84px; }
   font-size: 15.5px; line-height: 1.45; border-radius: 18px;
   padding: 10px 14px; max-width: 88%; margin-bottom: 10px; width: fit-content;
 }
-.bubble-tail { position: absolute; bottom: 0; width: 21px; height: 21px; z-index: -1; }
 .bubble-out { background: #E9E9EB; color: #111111; margin-right: auto; }
-.bubble-out .bubble-tail { left: -8px; transform: scaleX(-1); }
-.bubble-out .bubble-tail path { fill: #E9E9EB; }
 .bubble-in { background: #0A84FF; color: var(--white); margin-left: auto; }
-.bubble-in .bubble-tail { right: -8px; }
-.bubble-in .bubble-tail path { fill: #0A84FF; }
 .thread-chip {
   margin-top: 14px; text-align: center;
   background: #FFF6E3; border: 1px solid var(--gold);

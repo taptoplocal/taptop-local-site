@@ -150,7 +150,7 @@ section[id], footer[id] { scroll-margin-top: 84px; }
   background: var(--white);
   border: 1px solid #E2E2E8;
   border-radius: 18px; padding: 22px 20px;
-  margin-top: 40px; max-width: 420px;
+  margin: 40px auto 0; max-width: 340px;
   box-shadow: 0 24px 50px rgba(0, 0, 0, .35);
 }
 .thread-head {
@@ -162,14 +162,13 @@ section[id], footer[id] { scroll-margin-top: 84px; }
   font-size: 15.5px; line-height: 1.45; border-radius: 18px;
   padding: 10px 14px; max-width: 88%; margin-bottom: 10px; width: fit-content;
 }
-.bubble::before, .bubble::after { content: ""; position: absolute; bottom: 0; height: 18px; z-index: -1; }
-.bubble::after { background: var(--white); width: 12px; }
+.bubble-tail { position: absolute; bottom: 0; width: 21px; height: 21px; z-index: -1; }
 .bubble-out { background: #E9E9EB; color: #111111; margin-right: auto; }
-.bubble-out::before { left: -7px; width: 22px; background: #E9E9EB; border-bottom-right-radius: 16px 14px; }
-.bubble-out::after { left: -13px; border-bottom-right-radius: 10px; }
-.bubble-in { background: linear-gradient(180deg, #2B93F9, #0A69E8); color: var(--white); margin-left: auto; }
-.bubble-in::before { right: -7px; width: 22px; background: #0A69E8; border-bottom-left-radius: 16px 14px; }
-.bubble-in::after { right: -13px; border-bottom-left-radius: 10px; }
+.bubble-out .bubble-tail { left: -8px; transform: scaleX(-1); }
+.bubble-out .bubble-tail path { fill: #E9E9EB; }
+.bubble-in { background: #0A84FF; color: var(--white); margin-left: auto; }
+.bubble-in .bubble-tail { right: -8px; }
+.bubble-in .bubble-tail path { fill: #0A84FF; }
 .thread-chip {
   margin-top: 14px; text-align: center;
   background: #FFF6E3; border: 1px solid var(--gold);
@@ -407,7 +406,7 @@ section[id], footer[id] { scroll-margin-top: 84px; }
     display: grid; grid-template-columns: minmax(0, 640px) 380px;
     gap: 56px; align-items: center; justify-content: space-between;
   }
-  .thread { margin-top: 0; max-width: none; }
+  .thread { margin-top: 0; max-width: 340px; justify-self: center; width: 100%; }
   .steps { grid-template-columns: repeat(4, 1fr); }
 }
 

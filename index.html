@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -40,18 +40,6 @@
     {
       "@type": "Offer",
       "itemOffered": { "@type": "Service", "name": "Missed Call Text Back", "description": "Included in Google Business Profile Management." }
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Google Business Profile Optimization" },
-      "price": "500",
-      "priceCurrency": "USD"
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Website Design and Redesign" },
-      "price": "500",
-      "priceCurrency": "USD"
     }
   ]
 }
@@ -173,16 +161,20 @@
         </article>
       </div>
 
-      <div class="funnel">
-        <h3>What your monthly proof report counts</h3>
-        <div class="funnel-row">
-          <span class="funnel-stage">Calls</span><span class="funnel-arrow" aria-hidden="true">→</span>
-          <span class="funnel-stage">Missed</span><span class="funnel-arrow" aria-hidden="true">→</span>
-          <span class="funnel-stage">Texted back</span><span class="funnel-arrow" aria-hidden="true">→</span>
-          <span class="funnel-stage">Conversations</span><span class="funnel-arrow" aria-hidden="true">→</span>
-          <span class="funnel-stage funnel-final">Booked</span>
+      <div class="report-card">
+        <div class="report-head">
+          <h3>Your monthly proof report</h3>
+          <span class="report-sample">Sample</span>
         </div>
-        <p class="funnel-rule">A booking counts only when it is confirmed in the text thread, shown on your connected calendar, or marked booked by you. A click or a reply alone never counts.</p>
+        <ul class="report-rows">
+          <li><span>Calls</span><strong>46</strong></li>
+          <li><span>Missed</span><strong>18</strong></li>
+          <li><span>Texted back</span><strong>18</strong></li>
+          <li><span>Conversations</span><strong>12</strong></li>
+          <li class="report-booked"><span>Booked</span><strong>7</strong></li>
+        </ul>
+        <p class="report-worth">7 booked jobs, worth about $2,450 at a $350 average job, on a $300 plan.</p>
+        <p class="report-rule">A booking counts only when it is confirmed in the text thread, shown on your connected calendar, or marked booked by you. A click or a reply alone never counts.</p>
       </div>
 
       <div class="cta-row">
@@ -239,73 +231,7 @@
     </div>
   </section>
 
-  <!-- 5. WHAT THEY GET WHEN THEY SUBSCRIBE -->
-  <section class="section section-mist" id="start" data-theme="light">
-    <div class="wrap">
-      <h2>What happens when you subscribe</h2>
-      <p class="section-lead">You sign up once. The setup is done for you, step by step, and you can watch each step land in your own dashboard.</p>
-      <ol class="get-list">
-        <li>
-          <h3>You get your own login and dashboard</h3>
-          <p>Your account is yours alone. No other business sees your information, ever.</p>
-        </li>
-        <li>
-          <h3>We connect your Google Business Profile</h3>
-          <p>You grant manager access, and your profile work starts from there.</p>
-        </li>
-        <li>
-          <h3>Your business brain is built</h3>
-          <p>Your services, hours, the prices you approve, and your rules are collected into your brain, the one place the system answers from.</p>
-        </li>
-        <li>
-          <h3>Your text-back number goes live</h3>
-          <p>From that moment, a missed call gets a text back instead of silence.</p>
-        </li>
-        <li>
-          <h3>Your review link goes live</h3>
-          <p>Review requests start going out by text and link after jobs.</p>
-        </li>
-        <li>
-          <h3>Your first proof report lands</h3>
-          <p>At the end of the month you see the full funnel and the dollar value of the jobs it booked.</p>
-        </li>
-      </ol>
 
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
-        <p class="cta-note">Setup is done for you. The dashboard shows you every step.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 5B. WORKS ALONGSIDE -->
-  <section class="section" id="integrations" data-theme="light">
-    <div class="wrap">
-      <h2>Works alongside the tools you already use</h2>
-      <p class="section-lead">Keep your number, keep your calendar, keep your field software. The Never-Miss System fits around the tools your business already runs on, and booked jobs land where your team already looks.</p>
-      <div class="logo-strip" aria-label="Tools the Never-Miss System works alongside">
-        <div class="logo-track">
-          <div class="logo-group">
-            <div class="logo-item"><img src="assets/logo-jobber.jpg" alt="Jobber logo" width="44" height="44" loading="lazy"><span>Jobber</span></div>
-            <div class="logo-item"><img src="assets/logo-housecallpro.jpg" alt="Housecall Pro logo" width="44" height="44" loading="lazy"><span>Housecall Pro</span></div>
-            <div class="logo-item"><img src="assets/logo-servicetitan.jpg" alt="ServiceTitan logo" width="44" height="44" loading="lazy"><span>ServiceTitan</span></div>
-            <div class="logo-item"><img src="assets/logo-workiz.jpg" alt="Workiz logo" width="44" height="44" loading="lazy"><span>Workiz</span></div>
-            <div class="logo-item"><img src="assets/logo-google-calendar.jpg" alt="Google Calendar logo" width="44" height="44" loading="lazy"><span>Google Calendar</span></div>
-            <div class="logo-item"><img src="assets/logo-outlook.jpg" alt="Microsoft Outlook logo" width="44" height="44" loading="lazy"><span>Outlook Calendar</span></div>
-          </div>
-          <div class="logo-group" aria-hidden="true">
-            <div class="logo-item"><img src="assets/logo-jobber.jpg" alt="" width="44" height="44" loading="lazy"><span>Jobber</span></div>
-            <div class="logo-item"><img src="assets/logo-housecallpro.jpg" alt="" width="44" height="44" loading="lazy"><span>Housecall Pro</span></div>
-            <div class="logo-item"><img src="assets/logo-servicetitan.jpg" alt="" width="44" height="44" loading="lazy"><span>ServiceTitan</span></div>
-            <div class="logo-item"><img src="assets/logo-workiz.jpg" alt="" width="44" height="44" loading="lazy"><span>Workiz</span></div>
-            <div class="logo-item"><img src="assets/logo-google-calendar.jpg" alt="" width="44" height="44" loading="lazy"><span>Google Calendar</span></div>
-            <div class="logo-item"><img src="assets/logo-outlook.jpg" alt="" width="44" height="44" loading="lazy"><span>Outlook Calendar</span></div>
-          </div>
-        </div>
-      </div>
-      <p class="tool-note">Use none of these? Bookings are confirmed right in the text thread instead. No new software to learn, and nothing to replace.</p>
-    </div>
-  </section>
 
   <!-- 6. WHY BUY -->
   <section class="section" id="why" data-theme="light">
@@ -388,23 +314,78 @@
         <p class="price-note">Every agent included. No tiers.</p>
       </div>
 
-      <p class="secondary-head">One-time services, if you need them first</p>
-      <div class="cards cards-2">
-        <article class="card card-dark">
-          <h3>GBP Cleanup Sprint</h3>
-          <p class="card-price-dark">$500 one time, done in 48 hours</p>
-          <p>A full cleanup and optimization of your Google Business Profile, delivered in two days. When it is done, the subscription keeps it working and keeps your missed calls answered.</p>
-        </article>
-        <article class="card card-dark">
-          <h3>Website Design and Redesign</h3>
-          <p class="card-price-dark">$500 per site</p>
-          <p>A website that turns visitors into calls, built or rebuilt inside the platform you already use.</p>
-        </article>
+    </div>
+  </section>
+
+  <!-- 8. WHAT HAPPENS WHEN YOU SUBSCRIBE -->
+  <section class="section section-mist" id="start" data-theme="light">
+    <div class="wrap">
+      <h2>What happens when you subscribe</h2>
+      <p class="section-lead">You sign up once. The setup is done for you, step by step, and you can watch each step land in your own dashboard.</p>
+      <ol class="get-list">
+        <li>
+          <h3>You get your own login and dashboard</h3>
+          <p>Your account is yours alone. No other business sees your information, ever.</p>
+        </li>
+        <li>
+          <h3>We connect your Google Business Profile</h3>
+          <p>You grant manager access, and your profile work starts from there.</p>
+        </li>
+        <li>
+          <h3>Your business brain is built</h3>
+          <p>Your services, hours, the prices you approve, and your rules are collected into your brain, the one place the system answers from.</p>
+        </li>
+        <li>
+          <h3>Your text-back number goes live</h3>
+          <p>From that moment, a missed call gets a text back instead of silence.</p>
+        </li>
+        <li>
+          <h3>Your review link goes live</h3>
+          <p>Review requests start going out by text and link after jobs.</p>
+        </li>
+        <li>
+          <h3>Your first proof report lands</h3>
+          <p>At the end of the month you see the full funnel and the dollar value of the jobs it booked.</p>
+        </li>
+      </ol>
+
+      <div class="cta-row">
+        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <p class="cta-note">Setup is done for you. The dashboard shows you every step.</p>
       </div>
     </div>
   </section>
 
-  <!-- 8. FAQ -->
+  <!-- 9. WORKS ALONGSIDE -->
+  <section class="section" id="integrations" data-theme="light">
+    <div class="wrap">
+      <h2>Works alongside the tools you already use</h2>
+      <p class="section-lead">Keep your number, keep your calendar, keep your field software. The Never-Miss System fits around the tools your business already runs on, and booked jobs land where your team already looks.</p>
+      <div class="logo-strip" aria-label="Tools the Never-Miss System works alongside">
+        <div class="logo-track">
+          <div class="logo-group">
+            <div class="logo-item"><img src="assets/logo-jobber.jpg" alt="Jobber logo" width="44" height="44" loading="lazy"><span>Jobber</span></div>
+            <div class="logo-item"><img src="assets/logo-housecallpro.jpg" alt="Housecall Pro logo" width="44" height="44" loading="lazy"><span>Housecall Pro</span></div>
+            <div class="logo-item"><img src="assets/logo-servicetitan.jpg" alt="ServiceTitan logo" width="44" height="44" loading="lazy"><span>ServiceTitan</span></div>
+            <div class="logo-item"><img src="assets/logo-workiz.jpg" alt="Workiz logo" width="44" height="44" loading="lazy"><span>Workiz</span></div>
+            <div class="logo-item"><img src="assets/logo-google-calendar.jpg" alt="Google Calendar logo" width="44" height="44" loading="lazy"><span>Google Calendar</span></div>
+            <div class="logo-item"><img src="assets/logo-outlook.jpg" alt="Microsoft Outlook logo" width="44" height="44" loading="lazy"><span>Outlook Calendar</span></div>
+          </div>
+          <div class="logo-group" aria-hidden="true">
+            <div class="logo-item"><img src="assets/logo-jobber.jpg" alt="" width="44" height="44" loading="lazy"><span>Jobber</span></div>
+            <div class="logo-item"><img src="assets/logo-housecallpro.jpg" alt="" width="44" height="44" loading="lazy"><span>Housecall Pro</span></div>
+            <div class="logo-item"><img src="assets/logo-servicetitan.jpg" alt="" width="44" height="44" loading="lazy"><span>ServiceTitan</span></div>
+            <div class="logo-item"><img src="assets/logo-workiz.jpg" alt="" width="44" height="44" loading="lazy"><span>Workiz</span></div>
+            <div class="logo-item"><img src="assets/logo-google-calendar.jpg" alt="" width="44" height="44" loading="lazy"><span>Google Calendar</span></div>
+            <div class="logo-item"><img src="assets/logo-outlook.jpg" alt="" width="44" height="44" loading="lazy"><span>Outlook Calendar</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="tool-note">Use none of these? Bookings are confirmed right in the text thread instead. No new software to learn, and nothing to replace.</p>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
   <section class="section" id="faq" data-theme="light">
     <div class="wrap wrap-narrow">
       <h2>Questions owners ask</h2>
@@ -436,7 +417,7 @@
     </div>
   </section>
 
-  <!-- 9. FINAL CTA -->
+  <!-- 11. FINAL CTA -->
   <section class="section section-navy final-cta" id="subscribe" data-theme="dark">
     <div class="wrap wrap-narrow">
       <h2>Stop losing jobs to missed calls</h2>

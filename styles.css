@@ -147,26 +147,34 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .hero-note { margin-top: 18px; font-size: 0.9375rem; color: var(--hero-sub); }
 
 .thread {
-  background: var(--navy-soft);
-  border: 1px solid rgba(103, 206, 220, 0.35);
+  background: var(--white);
+  border: 1px solid #E2E2E8;
   border-radius: 18px; padding: 22px 20px;
   margin-top: 40px; max-width: 420px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, .35);
 }
 .thread-head {
-  font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
-  color: #B9C6D8; margin-bottom: 16px; font-weight: 600;
+  font-size: 12.5px; text-align: center;
+  color: #8E8E93; margin-bottom: 16px; font-weight: 600;
 }
 .bubble {
-  font-size: 15.5px; line-height: 1.45; border-radius: 16px;
-  padding: 11px 14px; max-width: 88%; margin-bottom: 10px; width: fit-content;
+  position: relative; z-index: 0;
+  font-size: 15.5px; line-height: 1.45; border-radius: 18px;
+  padding: 10px 14px; max-width: 88%; margin-bottom: 10px; width: fit-content;
 }
-.bubble-out { background: var(--teal-deep); color: var(--white); margin-right: auto; border-bottom-left-radius: 6px; }
-.bubble-in { background: var(--white); color: var(--ink); margin-left: auto; border-bottom-right-radius: 6px; }
+.bubble::before, .bubble::after { content: ""; position: absolute; bottom: 0; height: 18px; z-index: -1; }
+.bubble::after { background: var(--white); width: 12px; }
+.bubble-out { background: #E9E9EB; color: #111111; margin-right: auto; }
+.bubble-out::before { left: -7px; width: 22px; background: #E9E9EB; border-bottom-right-radius: 16px 14px; }
+.bubble-out::after { left: -13px; border-bottom-right-radius: 10px; }
+.bubble-in { background: linear-gradient(180deg, #2B93F9, #0A69E8); color: var(--white); margin-left: auto; }
+.bubble-in::before { right: -7px; width: 22px; background: #0A69E8; border-bottom-left-radius: 16px 14px; }
+.bubble-in::after { right: -13px; border-bottom-left-radius: 10px; }
 .thread-chip {
   margin-top: 14px; text-align: center;
-  background: rgba(229, 164, 77, 0.16); border: 1px solid var(--gold);
+  background: #FFF6E3; border: 1px solid var(--gold);
   border-radius: 12px; padding: 10px 14px;
-  color: var(--gold-light); font-weight: 700; font-size: 15px;
+  color: var(--navy); font-weight: 700; font-size: 15px;
 }
 
 /* Sections */

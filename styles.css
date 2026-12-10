@@ -350,6 +350,35 @@ section[id], footer[id] { scroll-margin-top: 84px; }
 .final-cta .section-lead { margin-left: auto; margin-right: auto; }
 .final-note { margin-top: 18px; color: var(--hero-sub); font-size: 0.9375rem; }
 
+/* Free report form (navy section; fields share the calculator input style) */
+.lead-form { margin: 32px auto 0; max-width: 640px; text-align: left; }
+.lead-fields { display: grid; gap: 18px; }
+.lead-field label { display: block; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+.lead-field input {
+  font-family: var(--font-body); font-size: 1.0625rem; padding: 12px 14px;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--white);
+  color: var(--ink); width: 100%; min-height: 48px;
+}
+.lead-field input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.lead-form .btn { display: block; width: 100%; margin-top: 26px; }
+.lead-form .btn[disabled] { opacity: 0.7; cursor: wait; }
+.lead-form .final-note { text-align: center; }
+.lead-trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.lead-error {
+  margin-top: 20px; padding: 12px 16px; border-radius: 10px;
+  background: var(--white); color: var(--gold-deep); font-weight: 700; border-left: 4px solid var(--gold-deep);
+}
+.lead-done {
+  margin: 32px auto 0; max-width: 640px; padding: 28px 26px; border-radius: 12px;
+  background: var(--navy-soft); border: 1px solid var(--teal-deep); border-top: 3px solid var(--gold);
+}
+.lead-done h3 { color: var(--white); margin-bottom: 10px; }
+.lead-done p { color: var(--hero-sub); }
+.lead-done a, .price-note a { color: var(--gold-light); }
+@media (min-width: 720px) {
+  .lead-fields { grid-template-columns: 1fr 1fr; }
+}
+
 /* Footer (R12 shape: services column, JS year) */
 .site-footer { background: var(--navy); color: var(--footer-text); padding: 64px 0 0; border-top: 1px solid rgba(103, 206, 220, 0.22); }
 .footer-grid { display: grid; gap: 36px; }

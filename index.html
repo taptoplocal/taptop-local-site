@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=14">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,7 +64,7 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="https://app.taptoplocal.com/login">Client login</a>
-      <a class="btn btn-gold btn-nav" href="https://square.link/u/fmUijEhK">Subscribe</a>
+      <a class="btn btn-gold btn-nav" href="#free-report">Free report</a>
     </nav>
   </div>
 </header>
@@ -79,7 +79,7 @@
         <h1>Missed calls become booked jobs.</h1>
         <p class="hero-sub">When a call comes in and nobody can answer, your customer gets a text back right away. The conversation keeps going until the job is booked. You see every call, every text, and every booking in one monthly proof report.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+          <a class="btn btn-gold btn-large" href="#free-report">Get my free missed-call report</a>
         </div>
         <p class="hero-note">Works with the phone number and the booking calendar you already use.</p>
       </div>
@@ -127,7 +127,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
         <p class="cta-note">Stop paying for jobs with silence. Answer every call, even the ones you miss.</p>
       </div>
     </div>
@@ -197,7 +197,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
         <p class="cta-note">The next call you miss still has a chance to book.</p>
       </div>
     </div>
@@ -244,7 +244,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
         <p class="cta-note">All of it, for every location, at one price.</p>
       </div>
     </div>
@@ -277,7 +277,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
         <p class="cta-note">One subscription. Every missed call answered.</p>
       </div>
     </div>
@@ -306,7 +306,7 @@
             <li><strong>A count you can trust.</strong> Booked only counts when the customer confirms in the text conversation or the job lands on your calendar. The number is never inflated.</li>
           </ul>
           <div class="cta-row">
-            <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+            <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
             <p class="cta-note">Dashboard included in the $300. Month to month, no contract.</p>
           </div>
         </div>
@@ -329,8 +329,8 @@
           <li>Monthly proof report with dollar value against your baseline</li>
           <li>Your own dashboard and private business brain</li>
         </ul>
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
-        <p class="price-note">Every agent included. No tiers.</p>
+        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Ready now? Subscribe</a>
+        <p class="price-note">Every agent included. No tiers. Not sure yet? <a href="#free-report">Get a free report first</a>.</p>
       </div>
 
     </div>
@@ -369,7 +369,7 @@
       </ol>
 
       <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe now</a>
+        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
         <p class="cta-note">Setup is done for you. The dashboard shows you every step.</p>
       </div>
     </div>
@@ -436,13 +436,44 @@
     </div>
   </section>
 
-  <!-- 11. FINAL CTA -->
-  <section class="section section-navy final-cta" id="subscribe" data-theme="dark">
+  <!-- 11. FREE REPORT FORM -->
+  <section class="section section-navy final-cta" id="free-report" data-theme="dark">
     <div class="wrap wrap-narrow">
-      <h2>Stop losing jobs to missed calls</h2>
-      <p class="section-lead section-lead-dark">Subscribe today, and the next call you miss still has a chance to book. Your setup is done for you, and your first proof report shows you exactly what it earned.</p>
-      <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Subscribe to The Never-Miss System</a>
-      <p class="final-note">$300/month per location. Everything included.</p>
+      <h2>Get your free missed-call report</h2>
+      <p class="section-lead section-lead-dark">Tell us where to reach you. Within one business day, we call you and walk through a free report on your business: your Google profile as customers see it, and what missed calls are likely costing you at your own average job value. No card, no password, no obligation.</p>
+
+      <form class="lead-form" id="leadForm" novalidate>
+        <div class="lead-fields">
+          <div class="lead-field">
+            <label for="leadBusiness">Business name</label>
+            <input id="leadBusiness" name="business_name" type="text" autocomplete="organization" required maxlength="120">
+          </div>
+          <div class="lead-field">
+            <label for="leadName">Your name</label>
+            <input id="leadName" name="contact_name" type="text" autocomplete="name" required maxlength="120">
+          </div>
+          <div class="lead-field">
+            <label for="leadPhone">Phone</label>
+            <input id="leadPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="40">
+          </div>
+          <div class="lead-field">
+            <label for="leadEmail">Email</label>
+            <input id="leadEmail" name="email" type="email" autocomplete="email" required maxlength="200">
+          </div>
+        </div>
+        <div class="lead-trap" aria-hidden="true">
+          <label for="leadSite">Leave this empty</label>
+          <input id="leadSite" name="company_site" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <p class="lead-error" id="leadError" role="alert" hidden></p>
+        <button class="btn btn-gold btn-large" type="submit" id="leadSubmit">Get my free report</button>
+        <p class="final-note">We use these details only to call you about your report. We never sell them.</p>
+      </form>
+
+      <div class="lead-done" id="leadDone" role="status" hidden tabindex="-1">
+        <h3>Thank you. Your request is in.</h3>
+        <p>We will call you within one business day to walk through your free report. Questions before then? Email <a href="mailto:hello@taptoplocal.com">hello@taptoplocal.com</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -473,8 +504,8 @@
     </div>
     <div class="footer-col">
       <h3>Start</h3>
-      <p>The subscription is the whole system: text back, follow up, reviews, profile management, and the proof report.</p>
-      <a class="btn btn-gold" href="https://square.link/u/fmUijEhK">Subscribe</a>
+      <p>See what missed calls cost your business first. The free report takes one short call.</p>
+      <a class="btn btn-gold" href="#free-report">Get my free report</a>
     </div>
   </div>
   <div class="wrap footer-legal">
@@ -486,9 +517,9 @@
 
 <div class="mobile-bar" data-theme="dark">
   <span class="mobile-bar-text">$300/mo per location</span>
-  <a class="btn btn-gold" href="https://square.link/u/fmUijEhK">Subscribe</a>
+  <a class="btn btn-gold" href="#free-report">Free report</a>
 </div>
 
-<script src="script.js?v=2"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>

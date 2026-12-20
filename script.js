@@ -28,31 +28,34 @@
   var year = document.getElementById('year');
   if (year) { year.textContent = new Date().getFullYear(); }
 
-  // The math runs on the visitor's own average booking value. Nothing is
-  // pre-filled and no number is claimed; the input is theirs.
+  // The math runs only on the visitor's own numbers: their average job
+  // value and their missed calls a week. Nothing is pre-filled, no number
+  // is claimed, and nothing leaves the page. Price is shown only in the
+  // Pricing section, so it is not used here.
   var input = document.getElementById('jobValue');
+  var missed = document.getElementById('missedWeek');
   var result = document.getElementById('calcResult');
 
   function money(n) {
     return '$' + n.toLocaleString('en-US', { maximumFractionDigits: 0 });
   }
 
-  if (input && result) {
-    input.addEventListener('input', function () {
-      var value = parseFloat(input.value);
-      if (!value || value <= 0) {
-        result.textContent = 'Type your number and see how fast the month pays for itself.';
-        return;
-      }
-      var jobs = Math.ceil(300 / value);
-      if (jobs === 1) {
-        result.textContent = 'One booked job at ' + money(value) +
-          ' covers the whole $300 month. Every booking after that is a job you would have lost.';
-      } else {
-        result.textContent = 'It takes ' + jobs + ' booked jobs at ' + money(value) +
-          ' to cover the $300 month. Missed calls you never hear about do not get the chance.';
-      }
-    });
+  function update() {
+    var value = parseFloat(input.value);
+    var perWeek = parseFloat(missed.value);
+    if (!value || value <= 0 || !perWeek || perWeek <= 0) {
+      result.textContent = 'Type your two numbers to see what is at stake each month.';
+      return;
+    }
+    // About 4.33 weeks in a month.
+    var calls = Math.round(perWeek * 52 / 12);
+    result.textContent = 'About ' + calls + ' missed calls a month. If just one in four of them was a job, that is ' +
+      money(Math.round(calls / 4) * value) + ' a month going to whoever called them back first.';
+  }
+
+  if (input && missed && result) {
+    input.addEventListener('input', update);
+    missed.addEventListener('input', update);
   }
 
   // Free missed-call report form. Sends to the Never-Miss app, which

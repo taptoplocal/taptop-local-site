@@ -35,13 +35,19 @@
   "makesOffer": [
     {
       "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Google Business Profile Management" },
+      "itemOffered": {
+        "@type": "Service",
+        "name": "The Never-Miss System",
+        "description": "Missed call text back, booking by text, reviews and Google profile care, and a monthly proof report. Month to month, no contract."
+      },
       "price": "300",
-      "priceCurrency": "USD"
-    },
-    {
-      "@type": "Offer",
-      "itemOffered": { "@type": "Service", "name": "Missed Call Text Back", "description": "Included in Google Business Profile Management." }
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "300",
+        "priceCurrency": "USD",
+        "unitText": "per month, per location"
+      }
     }
   ]
 }

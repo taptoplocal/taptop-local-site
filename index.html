@@ -16,9 +16,9 @@
 <link rel="icon" type="image/jpeg" href="assets/logo-icon-square.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=15">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="story.css?v=1">
+<link rel="stylesheet" href="home.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,13 +48,13 @@
 </script>
 </head>
 <body>
-<a class="skip-link" href="#pain">Skip to content</a>
+<a class="skip-link" href="#problem">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="TapTop Local, back to top">
-      <img src="assets/logo-icon-96.jpg" alt="" width="44" height="44">
-      <span class="brand-name">TapTop Local</span>
+      <img src="assets/logo-icon-96.jpg" alt="" width="36" height="36">
+      <span>TapTop Local</span>
     </a>
     <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
       <span class="menu-bars" aria-hidden="true"></span>
@@ -62,28 +62,34 @@
     </button>
     <nav class="main-nav" id="mainNav" aria-label="Main">
       <a href="#how">How it works</a>
-      <a href="#included">What is included</a>
+      <a href="#product">Product</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="https://app.taptoplocal.com/login">Client login</a>
-      <a class="btn btn-gold btn-nav" href="#free-report">Free report</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="https://app.taptoplocal.com/login">Log in</a>
+      <a class="btn btn-gold btn-sm" href="#free-report">Get a free report</a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <!-- 1. HERO -->
+  <!-- HERO -->
   <section class="hero" data-theme="dark">
-    <div class="wrap hero-inner hero-story">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">The Never-Miss System by TapTop Local</p>
-        <h1>Missed calls become booked jobs.</h1>
-        <p class="hero-sub">When a call comes in and nobody can answer, your customer gets a text back right away. The conversation keeps going until the job is booked. You see every call, every text, and every booking in one monthly proof report.</p>
+        <h1>Missed calls become booked&nbsp;jobs.</h1>
+        <p class="hero-sub">When you can't pick up, your caller gets a text back right away. It answers their questions, books the job, and shows you what it was worth.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold btn-large" href="#free-report">Get my free missed-call report</a>
+          <a class="btn btn-gold btn-lg" href="#free-report">Get my free report</a>
+          <a class="btn btn-ghost btn-lg" href="#how">See how it works</a>
         </div>
-        <p class="hero-note">Keep your phone number. Bookings can go straight onto your Google Calendar.</p>
+        <ul class="hero-facts">
+          <li>Keep your number</li>
+          <li>Books into Google Calendar</li>
+          <li>Month to month</li>
+        </ul>
       </div>
       <div class="story" id="story">
         <div class="story-sticky">
@@ -149,394 +155,230 @@
     </div>
   </section>
 
-  <!-- 2. PAIN AND MATH -->
-  <section class="section" id="pain" data-theme="light">
+  <!-- PROBLEM + CALCULATOR -->
+  <section class="section" id="problem">
+    <div class="wrap split">
+      <div class="split-head">
+        <h2>The job goes to whoever calls back first.</h2>
+        <p class="lead">Customers call when they need you, not when it's easy to answer. If nobody picks up and nobody follows up, they call the next business on the list.</p>
+      </div>
+      <ol class="moments">
+        <li><span class="m-num">01</span><div><h3>You're on a job</h3><p>You can't answer mid-job. The call rings out and the customer hears nothing.</p></div></li>
+        <li><span class="m-num">02</span><div><h3>It's after hours</h3><p>Calls come in at night and on weekends. Those callers still need the work done.</p></div></li>
+        <li><span class="m-num">03</span><div><h3>Nobody follows up</h3><p>A caller who hears nothing moves on. A voicemail rarely turns into a booked job.</p></div></li>
+      </ol>
+    </div>
+
     <div class="wrap">
-      <h2>Every missed call is a job someone else books</h2>
-      <p class="section-lead">Your customers call when they need you, not when it is convenient to answer. When nobody picks up and nobody follows up, the job does not wait. It goes to the next business on the list.</p>
-      <div class="cards cards-3">
-        <article class="card card-mist">
-          <h3>You are doing the work</h3>
-          <p>You cannot answer the phone in the middle of a job. The call rings out, and the customer hears nothing back.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>It is after hours</h3>
-          <p>Calls come in at night and on weekends, when there is nobody there to answer. Those callers still need the work done.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Nobody follows up</h3>
-          <p>A caller who hears nothing calls the next business. A voicemail almost never turns into a booked job.</p>
-        </article>
-      </div>
-
-      <div class="math-box">
-        <h3>What are missed calls costing you?</h3>
-        <p>Use your own numbers. Nothing is filled in for you, and nothing is sent anywhere.</p>
-        <label class="calc-label" for="jobValue">What is one booked job worth to your business?</label>
-        <div class="calc-row">
-          <span class="calc-prefix" aria-hidden="true">$</span>
-          <input id="jobValue" type="number" min="1" step="any" inputmode="decimal" placeholder="Your average job value" autocomplete="off">
-          <span class="calc-suffix">per booked job</span>
+      <div class="calc" aria-labelledby="calcTitle">
+        <div class="calc-copy">
+          <h3 id="calcTitle">What are missed calls costing you?</h3>
+          <p>Use your own numbers. Nothing is filled in for you, and nothing leaves this page.</p>
         </div>
-        <label class="calc-label" for="missedWeek">About how many calls go unanswered in a week?</label>
-        <div class="calc-row">
-          <input id="missedWeek" type="number" min="1" step="1" inputmode="numeric" placeholder="Missed calls" autocomplete="off">
-          <span class="calc-suffix">missed calls a week</span>
+        <div class="calc-inputs">
+          <label class="field">
+            <span>Average job value</span>
+            <span class="input-wrap"><span class="prefix" aria-hidden="true">$</span><input id="jobValue" type="number" min="1" step="any" inputmode="decimal" autocomplete="off"></span>
+          </label>
+          <label class="field">
+            <span>Missed calls a week</span>
+            <span class="input-wrap"><input id="missedWeek" type="number" min="1" step="1" inputmode="numeric" autocomplete="off"></span>
+          </label>
         </div>
-        <p class="calc-result" id="calcResult" aria-live="polite">Type your two numbers to see what is at stake each month.</p>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-        <p class="cta-note">Stop paying for jobs with silence. Answer every call, even the ones you miss.</p>
+        <div class="calc-out" aria-live="polite">
+          <p class="calc-num" id="calcNum">$—</p>
+          <p class="calc-note" id="calcResult">a month at stake. Type your two numbers to see it.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. HOW IT WORKS -->
-  <section class="section section-mist" id="how" data-theme="light">
+  <!-- HOW IT WORKS -->
+  <section class="section section-mist" id="how">
     <div class="wrap">
-      <h2>How it works</h2>
-      <p class="section-lead">No new app to learn on the job, no new calendar forced on you. The system sits behind your phone and your Google profile and does the answering for you.</p>
-      <div class="steps">
-        <article class="step">
-          <p class="step-num">1</p>
-          <h3>A call is missed</h3>
-          <p>Your phone rings while you are busy, closed, or on another call. It happens to every business, every week.</p>
-        </article>
-        <article class="step">
-          <p class="step-num">2</p>
-          <h3>The caller gets a text back right away</h3>
-          <p>Day or night, weekends too. The text comes from your business, in your name, so the caller stays with you. If it is an emergency, the caller replies 1 and you get an urgent alert right away.</p>
-        </article>
-        <article class="step">
-          <p class="step-num">3</p>
-          <h3>The conversation keeps going</h3>
-          <p>Questions get answered from your business brain: your services, your hours, the prices you approved. Follow up continues until the job is booked.</p>
-        </article>
-        <article class="step">
-          <p class="step-num">4</p>
-          <h3>You get the handoff</h3>
-          <p>Booked jobs land on your calendar and in your dashboard. Anything the system cannot answer is flagged for you, never guessed.</p>
-        </article>
+      <div class="section-head">
+        <h2>It sits behind your phone and answers for you.</h2>
+        <p class="lead">No new app to learn on the job, and no new calendar forced on you.</p>
+      </div>
+      <ol class="timeline">
+        <li><span class="t-dot">1</span><h3>A call is missed</h3><p>You're busy, closed, or on another call. It happens to every business, every week.</p></li>
+        <li><span class="t-dot">2</span><h3>They get a text right away</h3><p>From your business, in your name, day or night. Emergencies reply 1 and you get an urgent alert.</p></li>
+        <li><span class="t-dot">3</span><h3>The conversation keeps going</h3><p>Questions get answered from your business brain: your services, hours and approved prices.</p></li>
+        <li><span class="t-dot">4</span><h3>You get the booking</h3><p>The job lands on your calendar and dashboard. Anything it can't answer is flagged for you, never guessed.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section class="section" id="product">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Proof in dollars, not activity reports.</h2>
       </div>
 
-      <div class="report-card">
-        <div class="report-topbar" aria-hidden="true"><span class="rt-teal"></span><span class="rt-gold"></span></div>
-        <div class="report-doc">
-          <div class="report-letterhead">
-            <div class="report-brand">
-              <img class="report-logo" src="assets/logo-icon-96.jpg" alt="" width="54" height="54">
-              <div>
-                <p class="report-wordmark">TapTop Local</p>
-                <p class="report-tagline">The Never-Miss System</p>
-              </div>
-            </div>
-            <div class="report-contact">
-              <p><strong>Phone:</strong> (781) 725-2083</p>
-              <p><strong>Email:</strong> hello@taptoplocal.com</p>
-            </div>
-          </div>
-          <div class="report-rulebar" aria-hidden="true"><span class="rr-gold"></span><span class="rr-teal"></span></div>
-          <p class="report-to"><span class="report-to-label">To</span><strong>Sample Plumbing Co.</strong><span class="report-to-sub">November 2026</span></p>
-          <h3 class="report-title">Monthly Proof Report</h3>
-          <ul class="report-rows">
-            <li><span>Calls</span><strong>46</strong></li>
-            <li><span>Missed</span><strong>18</strong></li>
-            <li><span>Texted back</span><strong>18</strong></li>
-            <li><span>Conversations</span><strong>12</strong></li>
-            <li class="report-booked"><span>Booked</span><strong>7</strong></li>
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>See exactly what your missed calls were worth</h3>
+          <p>Your own private dashboard puts this month's booked jobs in dollars at the top of the page. Every job is traced back to the missed call it started as.</p>
+          <ul class="ticks">
+            <li>Booked jobs and their value, updated as they happen</li>
+            <li>Reviews answered and follow-ups sent, listed as proof of work</li>
+            <li>A count you can trust: a job only counts once it's confirmed</li>
           </ul>
-          <p class="report-worth">7 booked jobs, worth about $2,450 at a $350 average job.</p>
-          <p class="report-rule">A booking counts only when it is confirmed in the text thread, shown on your connected calendar, or marked booked by you. A click or a reply alone never counts.</p>
-          <div class="report-foot">
-            <span>(781) 725-2083 · hello@taptoplocal.com</span>
+        </div>
+        <figure class="feature-visual shot">
+          <img src="assets/dashboard-desktop.png" alt="The Never-Miss business dashboard showing what this month is worth and the jobs booked" width="1320" height="978" loading="lazy">
+          <figcaption>Sample dashboard with sample numbers.</figcaption>
+        </figure>
+      </div>
+
+      <div class="feature feature-flip">
+        <div class="feature-copy">
+          <h3>A monthly proof report you can hold up</h3>
+          <p>On the 1st of every month you get calls, missed calls, texts, conversations and bookings, plus what the booked jobs were worth against your starting baseline.</p>
+          <p class="fine">A booking counts only when it's confirmed in the text thread, on your connected calendar, or marked booked by you. A click or a reply alone never counts.</p>
+        </div>
+        <figure class="feature-visual">
+          <div class="report">
+            <div class="report-head">
+              <img src="assets/logo-icon-96.jpg" alt="" width="34" height="34">
+              <div><p class="r-brand">TapTop Local</p><p class="r-sub">Monthly Proof Report<br>November 2026</p></div>
+            </div>
+            <p class="r-to">Sample Plumbing Co.</p>
+            <ul class="r-rows">
+              <li><span>Calls</span><strong>46</strong></li>
+              <li><span>Missed</span><strong>18</strong></li>
+              <li><span>Texted back</span><strong>18</strong></li>
+              <li><span>Conversations</span><strong>12</strong></li>
+              <li class="r-booked"><span>Booked</span><strong>7</strong></li>
+            </ul>
+            <p class="r-worth"><strong>$2,450</strong> in booked jobs at a $350 average job</p>
           </div>
-        </div>
-        <div class="report-botbar" aria-hidden="true"><span class="rt-gold"></span><span class="rt-teal"></span></div>
+          <figcaption>Sample report with a sample business and numbers.</figcaption>
+        </figure>
       </div>
-      <p class="dash-caption report-caption">Sample report shown, with a sample business and sample numbers.</p>
 
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-        <p class="cta-note">The next call you miss still has a chance to book.</p>
+      <div class="feature">
+        <div class="feature-copy">
+          <h3>Your name stays in your control</h3>
+          <p>You set the playbook. Customers only hear answers you've approved, and anything outside it stops and comes to you instead of going out.</p>
+        </div>
+        <ul class="control-list">
+          <li><span class="ci" aria-hidden="true"></span><div><strong>Business brain</strong>Your services, hours and approved prices. It's the only place answers come from.</div></li>
+          <li><span class="ci" aria-hidden="true"></span><div><strong>Flagged, never guessed</strong>A question it can't answer is flagged for you to decide.</div></li>
+          <li><span class="ci" aria-hidden="true"></span><div><strong>Reviews with your approval</strong>Review requests go out after jobs. Replies wait for your OK.</div></li>
+        </ul>
+      </div>
+
+      <div class="included">
+        <h3>Everything's included in one plan</h3>
+        <ul class="included-grid">
+          <li>Missed call text back, day and night</li>
+          <li>Follow-up until the job is booked</li>
+          <li>Google Business Profile management</li>
+          <li>Google Business Profile optimization</li>
+          <li>Review requests and replies</li>
+          <li>Monthly proof report</li>
+          <li>Private dashboard and business brain</li>
+          <li>Your approval rules</li>
+        </ul>
+        <p class="works-with"><strong>Works with what you have:</strong> your phone number stays the same, and booked jobs go straight onto Google Calendar. Use a different calendar? Bookings are confirmed right in the text thread.</p>
       </div>
     </div>
   </section>
 
-  <!-- 4. WHAT IS INCLUDED -->
-  <section class="section" id="included" data-theme="light">
-    <div class="wrap">
-      <h2>Everything included in one subscription</h2>
-      <p class="section-lead">One subscription per location. Every agent included. No tiers, and no add-on fees for the parts that make it work.</p>
-      <div class="cards cards-2">
-        <article class="card card-mist">
-          <h3>Missed Call Text Back</h3>
-          <p>Included in your subscription, never a paid extra. Every missed call gets a text back right away, day and night, including weekends.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Follow up until it is booked</h3>
-          <p>The conversation does not stop at one text. It follows up until the job is booked and appointment-ready, then hands off to you.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Google Business Profile Management</h3>
-          <p>Your profile kept accurate and active: services, hours, and the details customers check before they decide to call.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Google Business Profile Optimization</h3>
-          <p>Your profile tuned so more of the right people find you, trust what they see, and call you first.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Reviews, handled with your approval</h3>
-          <p>Review requests go out by text and link after a job. Replies are written for you, and nothing customer-facing goes out without your approval.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Monthly proof report</h3>
-          <p>Calls, missed, texted, conversations, and booked, plus the dollar value of the booked jobs, measured against your starting baseline.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Your dashboard and business brain</h3>
-          <p>Your own private login and dashboard. Your services, hours, approved prices, and rules live in your business brain, and the system answers only from what you approved.</p>
-        </article>
-        <article class="card card-mist">
-          <h3>Your approval rules</h3>
-          <p>You set the playbook. Customer-facing messages follow it, and anything outside it stops and flags for you instead of going out.</p>
-        </article>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-        <p class="cta-note">All of it, for every location, at one price.</p>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- 6. WHY BUY -->
-  <section class="section" id="why" data-theme="light">
-    <div class="wrap">
-      <h2>Why owners buy it</h2>
-      <p class="section-lead">Not for the software. For the jobs that stop getting away.</p>
-      <div class="cards cards-2">
-        <article class="card card-mist">
-          <h3><span class="check" aria-hidden="true">✓</span> Never lose a job to an unanswered phone</h3>
-          <p>The call you miss in the evening is the job another business books minutes later. Now your callers hear back from you first.</p>
-        </article>
-        <article class="card card-mist">
-          <h3><span class="check" aria-hidden="true">✓</span> Proof in dollars, every month</h3>
-          <p>Not activity reports. Booked jobs and what they are worth, counted by a rule that never inflates the number, against your own baseline.</p>
-        </article>
-        <article class="card card-mist">
-          <h3><span class="check" aria-hidden="true">✓</span> Works with what you already use</h3>
-          <p>Keep your number. Keep your booking calendar. The system works alongside your tools instead of replacing them.</p>
-        </article>
-        <article class="card card-mist">
-          <h3><span class="check" aria-hidden="true">✓</span> Your name stays in your control</h3>
-          <p>Customer-facing messages follow your rules and your approvals. The system never guesses at an answer in your name.</p>
-        </article>
-      </div>
-
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-        <p class="cta-note">One subscription. Every missed call answered.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6B. YOUR DASHBOARD -->
-  <section class="section section-mist" id="dashboard" data-theme="light">
-    <div class="wrap">
-      <div class="dash-top">
-        <div class="dash-copy">
-          <p class="eyebrow">Included in your plan</p>
-          <h2>See exactly what your missed calls were worth</h2>
-          <p class="section-lead">Every subscriber gets a private dashboard. No charts to decode and nothing to manage. Just the proof, in plain words, updated as the work happens.</p>
-        </div>
-        <div class="dash-visual">
-          <img class="dash-desktop" src="assets/dashboard-desktop.png" alt="The Never-Miss client dashboard showing what this month is worth, the path from a missed call to a booked job, the jobs booked, and the work handled for the business" width="1320" height="978" loading="lazy">
-          <img class="dash-phone" src="assets/dashboard-mobile.png" alt="" width="800" height="1688" loading="lazy">
-          <p class="dash-caption">Sample dashboard shown, with sample numbers.</p>
-        </div>
-      </div>
-      <div class="dash-more">
-          <ul class="dash-features">
-            <li><strong>What this month is worth.</strong> Your booked jobs in dollars, at the top of the page.</li>
-            <li><strong>Every job traced to a call.</strong> Each booking shows the missed call it started as and when it was booked.</li>
-            <li><strong>Handled for you, listed as it happens.</strong> Reviews answered, follow-ups sent, profile updates made. Proof of work, not promises.</li>
-            <li><strong>A count you can trust.</strong> Booked only counts when the customer confirms in the text conversation or the job lands on your calendar. The number is never inflated.</li>
-          </ul>
-          <div class="cta-row">
-            <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-            <p class="cta-note">Dashboard included. Month to month, no contract.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 7. PRICING -->
+  <!-- PRICING -->
   <section class="section section-navy" id="pricing" data-theme="dark">
     <div class="wrap">
-      <h2>One price. Everything included.</h2>
-      <div class="price-panel">
-        <p class="price-name">The Never-Miss System by TapTop Local</p>
-        <p class="price-amount">$300<span class="price-per">/month per location</span></p>
-        <p class="price-trial">Starts with a 2-week free trial. Your 2 weeks begin once your texting registration is approved, the day the system can start texting your callers.</p>
-        <ul class="price-list">
-          <li>Missed call text back, day and night, including weekends</li>
-          <li>Follow up until the job is booked</li>
-          <li>Google Business Profile management and optimization</li>
-          <li>Review requests and replies, with your approval</li>
-          <li>Monthly proof report with dollar value against your baseline</li>
-          <li>Your own dashboard and private business brain</li>
+      <div class="section-head section-head-dark">
+        <h2>One plan. No tiers.</h2>
+      </div>
+      <div class="price">
+        <div class="price-main">
+          <p class="price-name">The Never-Miss System</p>
+          <p class="price-amount">$300<span>/month per location</span></p>
+          <p class="price-trial">Starts with a 2-week free trial. Your 2 weeks begin once your texting registration is approved, the day the system can start texting your callers.</p>
+          <a class="btn btn-gold btn-lg btn-block" href="#free-report">Start my free trial</a>
+          <p class="price-note">No card needed to start. Month to month, no contract.</p>
+        </div>
+        <div class="price-side">
+          <p class="price-side-title">Setup is done for you</p>
+          <ol class="setup">
+            <li>You get your own login and dashboard</li>
+            <li>You connect Google on Google's own screen. We never see your password</li>
+            <li>We build your business brain with you</li>
+            <li>Your text-back number goes live</li>
+            <li>Your review link goes live</li>
+            <li>Your first proof report lands at month end</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap faq-grid">
+      <div class="faq-head">
+        <h2>Questions owners ask</h2>
+        <p class="lead">Something else on your mind? Email <a href="mailto:hello@taptoplocal.com">hello@taptoplocal.com</a>.</p>
+      </div>
+      <div class="faq-list">
+        <details><summary>Do I keep my phone number?</summary><p>Yes. Customers keep calling the number they already know. The calls you miss get answered by text.</p></details>
+        <details><summary>Does it work with my calendar?</summary><p>With Google Calendar, it offers your open times and puts booked jobs straight onto it. With anything else, the booking is confirmed right in the text thread.</p></details>
+        <details><summary>Who approves what my customers see?</summary><p>You do. Messages follow your rules, review replies wait for your approval, and anything outside your business brain is flagged for you.</p></details>
+        <details><summary>What counts as a booked job?</summary><p>One confirmed in the text thread, shown on your connected calendar, or marked booked by you. Your monthly report uses the same rule.</p></details>
+        <details><summary>What if a customer asks something it doesn't know?</summary><p>It doesn't guess. It tells the customer you'll follow up and flags the question for you.</p></details>
+        <details><summary>Is there a free trial?</summary><p>Yes, 2 weeks. It starts once your texting registration is approved, because that's the day the system can start texting your callers. We start that paperwork on your setup call.</p></details>
+        <details><summary>What if I have more than one location?</summary><p>Each location gets its own plan, login and business brain. One business never sees another's information.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE REPORT -->
+  <section class="section section-navy final" id="free-report" data-theme="dark">
+    <div class="wrap final-grid">
+      <div class="final-copy">
+        <h2>See what missed calls are costing you.</h2>
+        <p class="lead lead-dark">Leave your details and we'll call you within one business day.</p>
+        <ul class="final-list">
+          <li>Your Google profile as customers see it</li>
+          <li>What missed calls likely cost you, at your own job value</li>
+          <li>No card, no password, no obligation</li>
         </ul>
-        <a class="btn btn-gold btn-large" href="#free-report">Start my free trial</a>
-        <p class="price-note">Every agent included. No tiers. No card needed to start: leave your details and we call you within one business day to set up your trial.</p>
       </div>
-
-    </div>
-  </section>
-
-  <!-- 8. WHAT HAPPENS WHEN YOU SUBSCRIBE -->
-  <section class="section section-mist" id="start" data-theme="light">
-    <div class="wrap">
-      <h2>What happens when you subscribe</h2>
-      <p class="section-lead">You sign up once. The setup is done for you, step by step, and you can watch each step land in your own dashboard.</p>
-      <ol class="get-list">
-        <li>
-          <h3>You get your own login and dashboard</h3>
-          <p>Your account is yours alone. No other business sees your information, ever.</p>
-        </li>
-        <li>
-          <h3>We connect your Google Business Profile</h3>
-          <p>You connect it with Google sign-in, on Google&rsquo;s own screen. We never see your Google password.</p>
-        </li>
-        <li>
-          <h3>Your business brain is built</h3>
-          <p>Your services, hours, the prices you approve, and your rules are collected into your brain, the one place the system answers from.</p>
-        </li>
-        <li>
-          <h3>Your text-back number goes live</h3>
-          <p>From that moment, a missed call gets a text back instead of silence.</p>
-        </li>
-        <li>
-          <h3>Your review link goes live</h3>
-          <p>Review requests start going out by text and link after jobs.</p>
-        </li>
-        <li>
-          <h3>Your first proof report lands</h3>
-          <p>At the end of the month you see the full funnel and the dollar value of the jobs it booked.</p>
-        </li>
-      </ol>
-
-      <div class="cta-row">
-        <a class="btn btn-gold btn-large" href="#free-report">Get my free report</a>
-        <p class="cta-note">Setup is done for you. The dashboard shows you every step.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. WORKS ALONGSIDE -->
-  <section class="section" id="integrations" data-theme="light">
-    <div class="wrap">
-      <h2>Works alongside the tools you already use</h2>
-      <p class="section-lead">Keep your number and keep your calendar. The Never-Miss System fits around how your business already runs, and booked jobs land where you already look.</p>
-      <ul class="tool-list">
-        <li class="tool-item"><span class="tool-icon tool-icon-phone" aria-hidden="true"></span><span><strong>Your phone number</strong>Customers keep calling the number they already know.</span></li>
-        <li class="tool-item"><img src="assets/logo-google-calendar.jpg" alt="" width="44" height="44" loading="lazy"><span><strong>Google Calendar</strong>Open times come from your calendar, and booked jobs go straight onto it.</span></li>
-      </ul>
-      <p class="tool-note">Use a different calendar, or none at all? Bookings are confirmed right in the text thread instead. No new software to learn, and nothing to replace.</p>
-    </div>
-  </section>
-
-  <!-- 10. FAQ -->
-  <section class="section" id="faq" data-theme="light">
-    <div class="wrap wrap-narrow">
-      <h2>Questions owners ask</h2>
-      <p class="section-lead">The honest answers, before you subscribe.</p>
-      <details class="faq-item">
-        <summary>Do I keep my phone number?</summary>
-        <p>Yes. Your customers keep calling the number they already know. The system works with your setup so the calls you miss get answered by text.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Does it work with my booking calendar?</summary>
-        <p>If you use Google Calendar, yes: the system offers your open times and puts booked jobs straight onto it. If you use something else, the booking is confirmed right in the text thread. No new calendar is forced on you.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Who approves what my customers see?</summary>
-        <p>You do. Customer-facing messages follow the rules you set, review replies wait for your approval, and anything outside your business brain is flagged for you instead of guessed.</p>
-      </details>
-      <details class="faq-item">
-        <summary>What counts as a booked job?</summary>
-        <p>A booking confirmed in the text thread, shown on your connected calendar, or marked booked by you. A click or a reply alone never counts, and your monthly report uses that same rule.</p>
-      </details>
-      <details class="faq-item">
-        <summary>What if a customer asks something the system does not know?</summary>
-        <p>It does not guess. It lets the customer know it will follow up, and it flags the question for you, so you decide the answer.</p>
-      </details>
-      <details class="faq-item">
-        <summary>Is there a free trial?</summary>
-        <p>Yes, 2 weeks free. Your trial starts only once your texting registration is approved, because that is the day the system can start texting your callers. We start that paperwork on your setup call.</p>
-      </details>
-      <details class="faq-item">
-        <summary>What if I have more than one location?</summary>
-        <p>Each location gets its own subscription, its own dashboard login, and its own business brain. One business never sees another business's information.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- 11. FREE REPORT FORM -->
-  <section class="section section-navy final-cta" id="free-report" data-theme="dark">
-    <div class="wrap wrap-narrow">
-      <h2>Get your free missed-call report</h2>
-      <p class="section-lead section-lead-dark">Tell us where to reach you. Within one business day, we call you and walk through a free report on your business: your Google profile as customers see it, and what missed calls are likely costing you at your own average job value. No card, no password, no obligation.</p>
-
-      <form class="lead-form" id="leadForm" novalidate>
-        <div class="lead-fields">
-          <div class="lead-field">
-            <label for="leadBusiness">Business name</label>
-            <input id="leadBusiness" name="business_name" type="text" autocomplete="organization" required maxlength="120">
+      <div class="form-card">
+        <form class="lead-form" id="leadForm" novalidate>
+          <div class="lead-fields">
+            <div class="lead-field"><label for="leadBusiness">Business name</label><input id="leadBusiness" name="business_name" type="text" autocomplete="organization" required maxlength="120"></div>
+            <div class="lead-field"><label for="leadName">Your name</label><input id="leadName" name="contact_name" type="text" autocomplete="name" required maxlength="120"></div>
+            <div class="lead-field"><label for="leadPhone">Phone</label><input id="leadPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="40"></div>
+            <div class="lead-field"><label for="leadEmail">Email</label><input id="leadEmail" name="email" type="email" autocomplete="email" required maxlength="200"></div>
           </div>
-          <div class="lead-field">
-            <label for="leadName">Your name</label>
-            <input id="leadName" name="contact_name" type="text" autocomplete="name" required maxlength="120">
+          <div class="lead-trap" aria-hidden="true">
+            <label for="leadSite">Leave this empty</label>
+            <input id="leadSite" name="company_site" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <div class="lead-field">
-            <label for="leadPhone">Phone</label>
-            <input id="leadPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="40">
-          </div>
-          <div class="lead-field">
-            <label for="leadEmail">Email</label>
-            <input id="leadEmail" name="email" type="email" autocomplete="email" required maxlength="200">
-          </div>
+          <p class="lead-error" id="leadError" role="alert" hidden></p>
+          <button class="btn btn-gold btn-lg btn-block" type="submit" id="leadSubmit">Get my free report</button>
+          <p class="final-note">We only use these details to call you about your report. We never sell them.</p>
+        </form>
+        <div class="lead-done" id="leadDone" role="status" hidden tabindex="-1">
+          <h3>Thank you. Your request is in.</h3>
+          <p>We'll call you within one business day. Questions before then? Email <a href="mailto:hello@taptoplocal.com">hello@taptoplocal.com</a>.</p>
         </div>
-        <div class="lead-trap" aria-hidden="true">
-          <label for="leadSite">Leave this empty</label>
-          <input id="leadSite" name="company_site" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <p class="lead-error" id="leadError" role="alert" hidden></p>
-        <button class="btn btn-gold btn-large" type="submit" id="leadSubmit">Get my free report</button>
-        <p class="final-note">We use these details only to call you about your report. We never sell them.</p>
-      </form>
-
-      <div class="lead-done" id="leadDone" role="status" hidden tabindex="-1">
-        <h3>Thank you. Your request is in.</h3>
-        <p>We will call you within one business day to walk through your free report. Questions before then? Email <a href="mailto:hello@taptoplocal.com">hello@taptoplocal.com</a>.</p>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="site-footer" data-theme="dark">
+<footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <p class="footer-brand-row">
-        <img src="assets/logo-icon-96.jpg" alt="" width="40" height="40">
-        <span class="brand-name">TapTop Local</span>
-      </p>
-      <p class="footer-blurb">The Never-Miss System by TapTop Local. Missed calls become booked jobs.</p>
+      <p class="brand"><img src="assets/logo-icon-96.jpg" alt="" width="32" height="32"><span>TapTop Local</span></p>
+      <p>The Never-Miss System. Missed calls become booked jobs.</p>
+      <p class="footer-loc">Norwood, Massachusetts</p>
     </div>
     <div class="footer-col">
       <h3>Services</h3>
@@ -546,31 +388,31 @@
       <p>Missed Call Text Back</p>
     </div>
     <div class="footer-col">
-      <h3>Explore</h3>
+      <h3>Product</h3>
       <a href="#how">How it works</a>
-      <a href="#included">What is included</a>
+      <a href="#product">Product</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </div>
     <div class="footer-col">
-      <h3>Start</h3>
-      <p>See what missed calls cost your business first. The free report takes one short call.</p>
-      <a class="btn btn-gold" href="#free-report">Get my free report</a>
+      <h3>Company</h3>
+      <a href="mailto:hello@taptoplocal.com">hello@taptoplocal.com</a>
+      <a href="tel:+17817252083">(781) 725-2083</a>
+      <a href="https://app.taptoplocal.com/login">Log in</a>
     </div>
   </div>
   <div class="wrap footer-legal">
-    <p>&copy; <span id="year"></span> TapTop Local. All rights reserved.</p>
-    <noscript><p>&copy; TapTop Local. All rights reserved.</p></noscript>
-    <p class="footer-legal-links"><a href="/terms">Terms &amp; Conditions</a> | <a href="/privacy">Privacy Policy</a> | <a href="/sms-consent">SMS Opt-In</a> | <a href="https://app.taptoplocal.com/login">Client login</a></p>
+    <p>&copy; <span id="year">2026</span> TapTop Local. All rights reserved.</p>
+    <p class="footer-legal-links"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/sms-consent">SMS Opt-In</a></p>
   </div>
 </footer>
 
-<div class="mobile-bar" data-theme="dark">
-  <span class="mobile-bar-text">See what missed calls cost you</span>
-  <a class="btn btn-gold" href="#free-report">Free report</a>
+<div class="mobile-bar">
+  <span>See what missed calls cost you</span>
+  <a class="btn btn-gold btn-sm" href="#free-report">Free report</a>
 </div>
 
 <script src="story.js?v=1"></script>
-<script src="script.js?v=4"></script>
+<script src="home.js?v=1"></script>
 </body>
 </html>

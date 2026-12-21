@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="story.css?v=1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -74,7 +75,7 @@
 
   <!-- 1. HERO -->
   <section class="hero" data-theme="dark">
-    <div class="wrap hero-inner">
+    <div class="wrap hero-inner hero-story">
       <div class="hero-copy">
         <p class="eyebrow">The Never-Miss System by TapTop Local</p>
         <h1>Missed calls become booked jobs.</h1>
@@ -84,13 +85,66 @@
         </div>
         <p class="hero-note">Keep your phone number. Bookings can go straight onto your Google Calendar.</p>
       </div>
-      <div class="thread" role="img" aria-label="Example text conversation: a missed call is answered by text and ends with a job booked for Thursday at 9 AM">
-        <p class="thread-head">Missed call · (555) 014-2200 · 2:14 PM</p>
-        <p class="bubble bubble-out">Sorry we missed your call. How can we help?</p>
-        <p class="bubble bubble-in">Hi, I need someone out this week. Is anything open?</p>
-        <p class="bubble bubble-out">Thursday at 9 AM is open. Want me to book it for you?</p>
-        <p class="bubble bubble-in">Yes, Thursday works.</p>
-        <p class="thread-chip">Booked: Thursday 9 AM. Counted in your monthly proof report.</p>
+      <div class="story" id="story">
+        <div class="story-sticky">
+          <p class="who"><span data-who="0">Your customer's phone</span><span data-who="1">Your phone</span></p>
+          <div class="stage" aria-hidden="true">
+            <div class="device" id="device">
+              <div class="face face-front">
+                <div class="scr scr-call">
+                  <div class="sb"><span class="sb-time">7:42</span><span class="sb-icons"><i class="sig"></i><i class="wifi"></i><i class="bat"></i></span></div>
+                  <div class="call-top">
+                    <p class="call-name">Sample Plumbing</p>
+                    <p class="call-state"><span data-calling>calling…</span><span data-noans>No Answer</span></p>
+                  </div>
+                  <div class="call-grid">
+                    <span><b></b>mute</span><span><b></b>keypad</span><span><b></b>speaker</span>
+                    <span><b></b>add call</span><span><b></b>FaceTime</span><span><b></b>contacts</span>
+                  </div>
+                  <div class="call-end"></div>
+                </div>
+                <div class="scr scr-msg">
+                  <div class="sb"><span class="sb-time">7:43</span><span class="sb-icons"><i class="sig"></i><i class="wifi"></i><i class="bat"></i></span></div>
+                  <div class="msg-head">
+                    <span class="msg-back">‹</span>
+                    <span class="avatar">SP</span>
+                    <span class="msg-name">Sample Plumbing ›</span>
+                  </div>
+                  <div class="msg-body">
+                    <p class="stamp">Text Message<br>Today 7:43 PM</p>
+                    <p class="b b-them" data-at="0.30">Hi, this is Sample Plumbing. Sorry we missed your call! If this is an emergency, reply 1. To book a time, reply 2. Otherwise, reply here with what you need and we'll get right back to you. Reply STOP to end.</p>
+                    <p class="b b-me" data-at="0.40">2</p>
+                    <p class="b b-them" data-at="0.49">Here are our next open times:<br>A) Fri 8–10 AM<br>B) Fri 10 AM–12 PM<br>Reply A or B to book, or tell us a time that works better.</p>
+                    <p class="b b-me" data-at="0.58">A</p>
+                    <p class="b b-them" data-at="0.66">You're booked with Sample Plumbing for Fri 8–10 AM. If anything changes, just reply here.</p>
+                    <p class="b b-me" data-at="0.71">Perfect, thank you!</p>
+                    <p class="typing" data-typing><span></span><span></span><span></span></p>
+                  </div>
+                  <div class="msg-input"><span>Text Message</span></div>
+                </div>
+              </div>
+              <div class="face face-back">
+                <div class="scr scr-lock">
+                  <div class="sb"><span class="sb-time"></span><span class="sb-icons"><i class="sig"></i><i class="wifi"></i><i class="bat"></i></span></div>
+                  <p class="lock-date">Thursday, December 17</p>
+                  <p class="lock-time">7:46</p>
+                  <div class="notif" data-at="0.86">
+                    <p class="n-top"><span class="n-app"></span>TAPTOP LOCAL<span class="n-when">now</span></p>
+                    <p class="n-title">New booking</p>
+                    <p class="n-body">New booking by text: (555) 014-2200 picked Fri 8–10 AM. They missed you on the phone and booked through TapTop Local.</p>
+                  </div>
+                  <div class="lock-bottom"><span></span><span></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <ol class="beats" aria-label="How a missed call becomes a booked job">
+            <li data-beat="0"><span>1</span>A customer calls after hours. Nobody can answer.</li>
+            <li data-beat="1"><span>2</span>They get a text back right away and book a time.</li>
+            <li data-beat="2"><span>3</span>You get the alert, and the job goes on your calendar.</li>
+          </ol>
+          <p class="story-label">Sample business. Real texts and alerts the system sends.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -337,8 +391,8 @@
           <li>Monthly proof report with dollar value against your baseline</li>
           <li>Your own dashboard and private business brain</li>
         </ul>
-        <a class="btn btn-gold btn-large" href="https://square.link/u/fmUijEhK">Ready now? Subscribe</a>
-        <p class="price-note">Every agent included. No tiers. Not sure yet? <a href="#free-report">Get a free report first</a>.</p>
+        <a class="btn btn-gold btn-large" href="#free-report">Start my free trial</a>
+        <p class="price-note">Every agent included. No tiers. No card needed to start: leave your details and we call you within one business day to set up your trial.</p>
       </div>
 
     </div>
@@ -516,6 +570,7 @@
   <a class="btn btn-gold" href="#free-report">Free report</a>
 </div>
 
+<script src="story.js?v=1"></script>
 <script src="script.js?v=4"></script>
 </body>
 </html>

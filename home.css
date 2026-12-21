@@ -259,6 +259,21 @@ h3 { font-size: 1.1875rem; line-height: 1.3; letter-spacing: -0.01em; font-weigh
 
 .mobile-bar { display: none; }
 
+/* About and trust */
+.about-copy h2 { max-width: 15ch; }
+.about-promise { margin-top: 20px; max-width: 36rem; color: var(--ink); font-size: 1.0625rem; line-height: 1.6; }
+.about-sign { margin-top: 32px; display: flex; align-items: center; gap: 16px; }
+.about-sign img { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 3px var(--white), 0 0 0 4px var(--line); }
+.about-sign p { font: 700 1.125rem/1.3 var(--font-display); color: var(--navy); }
+.about-sign span { display: block; margin-top: 4px; font: 500 0.9375rem/1.4 var(--font-body); color: var(--muted); }
+.about-contact { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.about-contact a, .trust-links a { color: var(--teal-deep); font-weight: 600; }
+.trust h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.trust-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.trust-list li { padding: 18px 0; border-bottom: 1px solid var(--line); color: var(--muted); line-height: 1.55; }
+.trust-list strong { display: block; color: var(--navy); font-weight: 700; margin-bottom: 2px; }
+.trust-links { margin-top: 20px; font-size: 0.9375rem; color: var(--muted); }
+
 /* Tablet */
 @media (max-width: 1080px) {
   .calc { grid-template-columns: 1fr 1fr; }
